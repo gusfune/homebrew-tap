@@ -2,7 +2,7 @@
 # SHA-256 filled in to .build/release/gridlock.rb. Copy that file to Casks/gridlock.rb in the tap.
 cask "gridlock" do
   version "1.1.1"
-  sha256 "baf690ea2b50887f5182870984b8574eb7070ba6df4348a46bb809ed4d6f1f4e"
+  sha256 "69dbce7e45d2a967ad5b43e9ea507718d53ba8fee954a6d339d6ff837128d058"
 
   url "https://github.com/gusfune/gridlock/releases/download/v#{version}/Gridlock-#{version}.zip"
   name "Gridlock"
